@@ -5,9 +5,28 @@ permissions:
 on:
   push:
     branches:
-      "*"
-    tags-ignore:
-      - '\d+.\d+.\d+'
+      - main
+    paths:
+      - Gemfile
+      - Gemfile.lock
+      - "articles/**"
+      - "bin/**"
+      - "fly.toml"
+      - "lib/**"
+      - "posts/**"
+      - "public/**"
+      - "views/**"
+  pull_request:
+    paths:
+      - Gemfile
+      - Gemfile.lock
+      - "articles/**"
+      - "bin/**"
+      - "fly.toml"
+      - "lib/**"
+      - "posts/**"
+      - "public/**"
+      - "views/**"
 
 jobs:
   test:

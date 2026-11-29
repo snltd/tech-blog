@@ -6,6 +6,19 @@ on:
   push:
     branches:
       - main
+    paths:
+      - Dockerfile
+      - Gemfile
+      - Gemfile.lock
+      - "articles/**"
+      - "bin/**"
+      - "fly.toml"
+      - "lib/**"
+      - "posts/**"
+      - "public/**"
+      - "views/**"
+      - .github/workflows/fly.yml
+
 jobs:
   deploy:
     name: Deploy app
