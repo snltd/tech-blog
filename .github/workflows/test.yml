@@ -11,7 +11,6 @@ on:
       - Gemfile.lock
       - "articles/**"
       - "bin/**"
-      - "fly.toml"
       - "lib/**"
       - "posts/**"
       - "public/**"
@@ -22,7 +21,6 @@ on:
       - Gemfile.lock
       - "articles/**"
       - "bin/**"
-      - "fly.toml"
       - "lib/**"
       - "posts/**"
       - "public/**"
